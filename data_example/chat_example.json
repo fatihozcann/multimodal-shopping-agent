@@ -1,0 +1,17 @@
+{
+  "_id": "66f2b1e9d9b9f203b41a0123",
+  "user_id": "user_123",
+  "messages": [
+    {
+      "from": "user",
+      "text": "1500 TL civarında bluetooth hoparlör arıyorum.",
+      "time": "2024-09-26T12:45:00Z"
+    },
+    {
+      "from": "agent",
+      "agent_name": "Ürün Arama Ajanı",
+      "text": "İşte sana uygun bazı hoparlörler: JBL GO 3, Sony XB12.",
+      "time": "2024-09-26T12:45:10Z"
+    }
+  ]
+}
